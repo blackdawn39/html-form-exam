@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HTML FORM EXAM</title>
+</head>
+<body>
+    <form action="https://formsubmit.co/ayerfirat@gmail.com" method="POST">
+        <div>
+            <label for="name">İsim</label>
+            <input name="name" type="text" id="name" placeholder="Adınız" minlength="2" maxlength="10" required>
+        </div>
+        <br>
+        <div>
+            <label for="surname">Soyisim</label>
+            <input name="surname" type="text" id="surname" placeholder="Soyadınız" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">E-Posta adresi</label>
+            <input name="email" type="email" id="email" placeholder="E-Posta" required>
+        </div>
+        <br>
+        <div>
+            <label for="age">Yaşınız</label>
+            <input name="age" type="number" id="age" min="15" max="70" step="1" required>
+        </div>
+        <br>
+        <div>
+            <label for="">Mesajınız</label>
+            <textarea id="textarea" name="textarea" rows="4" cols="20" required>
+            </textarea>
+        </div>
+        <br>
+        <div>
+            <label for="rating">Sitemizi ne kadar beğendiniz?</label>
+            <input type="range" id="rating" name="rating" min="0" max="10" value="0">
+        </div>
+        <br>
+        <button type="submit">Gönder</button>
+    </form>
+</body>
+</html>
